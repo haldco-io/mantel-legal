@@ -1,2 +1,160 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta http-equiv="refresh" content="0; url=support.html"><title>Mantel</title></head><body><a href="support.html">Mantel support</a></body></html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>mantel — every activity gets a space</title>
+<meta name="description" content="chat, plans, and lists — together, for the whole family. no accounts, no ads. your family's data stays in your family's iCloud.">
+<meta property="og:title" content="mantel — family spaces">
+<meta property="og:description" content="chat, plans, and lists — together. for the whole family. free for 3 spaces.">
+<style>
+:root{
+  --paper:#F7F5F0; --card:#F0EDE6; --ink:#3B3632; --muted:#8A847C;
+  --coral:#B34456; --terracotta:#D4846F;
+  --indigo:#3B4FBF; --amber:#F7A832;
+  --field:#247A42; --pink:#E44D6E;
+  --grape:#8B4FBF; --mint:#3BBFA0;
+  --steel:#2B728F; --gold:#D4A84B;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:ui-rounded,-apple-system,BlinkMacSystemFont,"SF Pro Rounded","SF Pro Text",sans-serif;
+  background:var(--paper); color:var(--ink); line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:680px;margin:0 auto;padding:0 24px}
+header{padding:28px 0}
+.wordmark{font-weight:900;font-size:22px;letter-spacing:-0.02em}
+.hero{padding:48px 0 40px}
+h1{font-weight:900;font-size:clamp(40px,9vw,64px);line-height:1.04;letter-spacing:-0.03em;margin-bottom:20px}
+.hero p.sub{font-size:clamp(18px,3.5vw,22px);color:var(--ink);max-width:480px;margin-bottom:28px}
+.bar{width:56px;height:3px;background:var(--coral);margin:0 0 24px}
+.cta{display:inline-block;background:var(--ink);color:var(--paper);font-weight:700;font-size:16px;
+  padding:14px 26px;border-radius:12px;text-decoration:none}
+.cta small{display:block;font-weight:400;font-size:12px;opacity:.75}
+.freeline{display:inline-block;margin-left:14px;font-size:14px;color:var(--muted)}
+/* geometric composition */
+.geo{display:flex;gap:10px;align-items:flex-end;margin:40px 0 8px}
+.geo div{border-radius:4px}
+.g1{width:120px;height:72px;background:var(--coral)}
+.g2{width:80px;height:56px;background:var(--terracotta)}
+.g3{width:40px;height:40px;background:var(--indigo)}
+.g4{width:24px;height:24px;background:var(--amber)}
+/* space cards */
+.spaces{display:grid;gap:14px;margin:44px 0 8px}
+.space{background:var(--card);border-radius:16px;padding:18px 20px;display:flex;gap:14px;align-items:flex-start}
+.space .stripe{width:6px;align-self:stretch;border-radius:3px;flex:none}
+.space h3{font-weight:800;font-size:17px;letter-spacing:-0.01em}
+.space p{font-size:14px;color:var(--muted)}
+.space .meta{font-size:12.5px;margin-top:6px;font-weight:600}
+.s-soccer .stripe{background:var(--field)} .s-soccer .meta{color:var(--field)}
+.s-house .stripe{background:var(--steel)} .s-house .meta{color:var(--steel)}
+.s-sat .stripe{background:var(--grape)} .s-sat .meta{color:var(--grape)}
+section{padding:56px 0}
+h2{font-weight:900;font-size:clamp(26px,5.5vw,36px);letter-spacing:-0.02em;line-height:1.15;margin-bottom:14px}
+section p{max-width:520px;font-size:17px}
+.privacy{background:var(--ink);color:var(--paper)}
+.privacy .bar{background:var(--amber)}
+.privacy p{color:#D8D3CC}
+.plus .bar{background:var(--grape)}
+.plus ul{list-style:none;margin:18px 0 24px;display:grid;gap:10px;max-width:520px}
+.plus li{background:var(--card);border-radius:12px;padding:12px 16px;font-size:15.5px;display:flex;gap:10px;align-items:center}
+.plus li b{font-weight:800}
+.dot{width:10px;height:10px;border-radius:3px;flex:none}
+.price{font-weight:900;font-size:22px;margin:8px 0 20px}
+.price small{font-weight:400;font-size:14px;color:var(--muted)}
+footer{padding:48px 0 64px;border-top:1px solid #E4DFD6;margin-top:24px}
+footer .made{font-weight:700;font-size:15px;margin-bottom:12px}
+footer nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px}
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--ink)}
+@media (max-width:480px){ .geo{transform:scale(.85);transform-origin:left} .freeline{display:block;margin:10px 0 0} }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header><div class="wordmark">mantel</div></header>
+
+  <div class="hero">
+    <div class="bar"></div>
+    <h1>every activity gets a space.</h1>
+    <p class="sub">chat, plans, and lists — together. for the whole family.</p>
+    <a class="cta" href="#plus">coming soon to the App Store<small>join the TestFlight — support@haldco.io</small></a>
+    <span class="freeline">free for 3 spaces</span>
+
+    <div class="spaces">
+      <div class="space s-soccer">
+        <div class="stripe"></div>
+        <div>
+          <h3>spring soccer</h3>
+          <p>"picture day moved to thursday — who can drive?"</p>
+          <div class="meta">practice · tue 5:30 · 2 tasks open</div>
+        </div>
+      </div>
+      <div class="space s-house">
+        <div class="stripe"></div>
+        <div>
+          <h3>the house</h3>
+          <p>"gutters before saturday's rain. taking volunteers."</p>
+          <div class="meta">3 tasks · groceries list updated</div>
+        </div>
+      </div>
+      <div class="space s-sat">
+        <div class="stripe"></div>
+        <div>
+          <h3>sat prep</h3>
+          <p>"practice test scored — up 60 points 🎉"</p>
+          <div class="meta">tutor · wed 7:00 · registration due jun 1</div>
+        </div>
+      </div>
+    </div>
+    <div class="geo"><div class="g1"></div><div class="g2"></div><div class="g3"></div><div class="g4"></div></div>
+  </div>
+</div>
+
+<div class="wrap">
+  <section>
+    <div class="bar"></div>
+    <h2>one space, one focus.</h2>
+    <p>the soccer space holds soccer. the trip space holds the trip. "what about saturday?" becomes the plan — right there in the conversation. nothing falls through.</p>
+  </section>
+</div>
+
+<div class="privacy">
+  <div class="wrap">
+    <section>
+      <div class="bar"></div>
+      <h2>your family's data stays in your family's iCloud.</h2>
+      <p>no accounts. no ads. no tracking. mantel has no servers — we couldn't read your messages if we wanted to.</p>
+    </section>
+  </div>
+</div>
+
+<div class="wrap">
+  <section class="plus" id="plus">
+    <div class="bar"></div>
+    <h2>free where it counts.</h2>
+    <p>messages, calendar, and lists are free — for 3 spaces, forever. mantel plus unlocks:</p>
+    <ul>
+      <li><span class="dot" style="background:var(--coral)"></span><b>unlimited spaces</b>&nbsp;— one for every season</li>
+      <li><span class="dot" style="background:var(--indigo)"></span><b>photos in chat</b>&nbsp;— the moment, not just the plan</li>
+      <li><span class="dot" style="background:var(--field)"></span><b>calendar import</b>&nbsp;— your device calendars, pulled in</li>
+      <li><span class="dot" style="background:var(--grape)"></span><b>all 8 themes</b>&nbsp;— every space gets its own poster</li>
+    </ul>
+    <div class="price">$39.99 a year <small>or $4.99 a month · one subscription — the whole family</small></div>
+    <a class="cta" href="mailto:support@haldco.io?subject=Mantel%20TestFlight">coming soon — join the beta</a>
+  </section>
+
+  <footer>
+    <div class="made">made by a dad who was tired of scrolling.</div>
+    <nav>
+      <a href="privacy.html">privacy</a>
+      <a href="support.html">support</a>
+      <a href="mailto:support@haldco.io">support@haldco.io</a>
+    </nav>
+  </footer>
+</div>
+
+</body>
+</html>
